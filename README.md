@@ -1,6 +1,6 @@
 <div align="center">
 
-![Banner](assets/banner.svg)
+![Banner](banner.svg)
 
 # 📊 Sales & Profit Performance Dashboard
 
@@ -41,7 +41,7 @@ sales.csv  ──►  Python (Jupyter)  ──►  MySQL  ──►  Power BI Da
 
 ## 📌 Key Metrics (KPIs)
 
-![KPIs](assets/kpi.svg)
+![KPIs](kpi.svg)
 
 ---
 
@@ -49,9 +49,9 @@ sales.csv  ──►  Python (Jupyter)  ──►  MySQL  ──►  Power BI Da
 
 <div align="center">
 
-![Category](assets/category.svg)
+![Category](category.svg)
 
-![Gender](assets/gender.svg)
+![Gender](gender.svg)
 
 </div>
 
@@ -155,7 +155,6 @@ ORDER BY revenue DESC;
 | `DA-Project.sql` | MySQL queries |
 | `DA-project-kappa.pbix` | Power BI dashboard file |
 | `dashboard.png` | Dashboard screenshot |
-| `assets/` | Animated SVGs used in this README (banner, KPIs, charts) |
 
 ---
 
