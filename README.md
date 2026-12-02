@@ -1,15 +1,8 @@
-<!-- ============ BIG COLORFUL BANNER ============ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=260&section=header&text=Sales%20%26%20Profit%20Dashboard&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20%E2%86%92%20MySQL%20%E2%86%92%20Power%20BI&descSize=24&descAlignY=60" width="100%" />
-</p>
-
 <h1 align="center">📊 SALES & PROFIT PERFORMANCE DASHBOARD 📈</h1>
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=End-to-End+Data+Analytics+Project;Python+%E2%86%92+MySQL+%E2%86%92+Power+BI;Revenue+%7C+Profit+%7C+Category+%7C+Gender+Insights" alt="Typing SVG" />
-  </a>
-</p>
+<h3 align="center">🐍 Python ➜ 🛢️ MySQL ➜ 📊 Power BI</h3>
+
+<p align="center"><b>End-to-End Data Analytics Project</b></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-Pandas-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -176,7 +169,3 @@ This project analyses retail sales data to understand **revenue, profit, custome
 </p>
 
 <p align="center"><b>⭐ If you like this project, give it a star! ⭐</b></p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=120&section=footer" width="100%" />
-</p>
